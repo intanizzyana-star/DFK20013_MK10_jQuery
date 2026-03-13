@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JQM Login - DFK20013</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    <script src="script.js"></script>
+   
+</head>
+<body>
+
+    <div data-role="page" id="page" data-theme="a">
+
+        <div data-role="header" data-theme="b">
+            <h1>Log In System</h1>
+        </div>
+
+        <div data-role="main" class="ui-content" data-theme="e">
+            <h3>Log In</h3>
+            
+            <form  method="post" onsubmit="return semak()">
+                <label for="username">Username:</label>
+                <input type="text" name="username" id="username" placeholder="Enter username" data-theme="d">
+                
+                <label for="password">Password:</label>
+                <input type="password" name="password" id="password" placeholder="Enter password" data-theme="d">
+                
+                <button type="submit" class="ui-btn ui-btn-b ui-corner-all">Submit</button>
+            </form>
+
+            <div data-role="popup" id="popup" data-overlay-theme="b" data-theme="b" data-dismissible="false">
+                <div data-role="header">
+                    <h1>Alert</h1>
+                </div>
+                <div data-role="main" class="ui-content">
+                    <p id="popupText"></p>
+                    <a href="#" class="ui-btn ui-corner-all  ui-btn-b" data-rel="back">OK</a>
+                </div>
+            </div>
+        </div>
+
+        <div data-role="footer"  data-position="fixed" data-theme="c">
+            <h4>&copy; 2026 jQuery Mobile</h4>
+        </div>
+    </div>
+
+    <div data-role="page" id="page2" data-theme="a">
+
+        <div data-role="header" data-theme="b">
+            <h1>HIII!!</h1>
+        </div>
+
+        <div data-role="main" class="ui-content" data-theme="e">
+            <h3>Login Successful!</h3>
+            <p>Welcome, <span id="user"></span>!</p>
+            <p>You have successfully logged in.</p>
+        </div>
+
+        <div data-role="footer" data-position="fixed" data-theme="c">
+            <h4>&copy; 2026 jQuery Mobile</h4>
+            <a href = "https://www.instagram.com" target="_blank" class="ui-btn ui-corner-all  ui-btn-b">Instagram</a> |
+            <a href = "https://www.facebook.com" target="_blank" class="ui-btn ui-corner-all  ui-btn-b">Facebook</a> |
+            <a href="#page" class="ui-btn ui-corner-all  ui-btn-b">Log Out</a>
+        </div>
+    </div>
+
+</body>
+</html>
